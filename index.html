@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sara Jafari | front-end developer">
+    <title>Weather App | AJAX Practice | Sara Jafari</title>
+
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <div class="container main-container p-5 pb-0">
+        <div class="row justify-content-center">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-12">
+                        <h2 class="text-center mb-4 text-white">Weather App</h2>
+                    </div>
+                </div>
+
+                <div class="row justify-content-center">
+                    <div class="col-12 col-lg-7">
+                        <div class="weather-card p-4">
+
+                            <!-- Search Form -->
+                            <div class="d-block d-md-flex gap-2">
+                                <input type="text" id="cityInput" class="form-control" placeholder="Enter city name...">
+                                <button class="btn btn-dark mt-2 mt-md-0" id="getWeatherBtn">Search</button>
+                            </div>
+
+                            <span class="text-danger d-block text_error"></span>
+
+                            <!-- Weather Result -->
+                            <div id="weatherResult" class="text-center text-white mt-3 d-none">
+                                <h3 id="cityName"></h3>
+                                <div class="display-4 my-3" id="temp"></div>
+                                <p class="lead m-0" id="description"></p>
+                                <img id="weatherIcon" src="" alt="Weather Icon" width="100">
+
+                                <div class="d-flex justify-content-around mt-4">
+                                    <div>Humidity: <span id="humidity"> </span>%</div>
+                                    <div>Wind: <span id="windSpeed"> </span> km/h</div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="my-4">
+        <p>Inplemented by Sara Jafari</p>
+
+        <ul class="d-flex justify-content-center align-items-center gap-2">
+            <li>
+                <a target="_blank" href="https://github.com/sara.jafari.developer">
+                    <img src="assets/images/github.png" alt="sara jafari GitHub | front-end developer">
+                </a>
+            </li>
+        </ul>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,64 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    background-color: #0f172a;
+    background-image:
+        radial-gradient(at 20% 20%, rgba(59, 130, 246, 0.35) 0px, transparent 50%),
+        radial-gradient(at 80% 30%, rgba(139, 92, 246, 0.35) 0px, transparent 50%),
+        radial-gradient(at 50% 80%, rgba(34, 211, 238, 0.25) 0px, transparent 50%),
+        linear-gradient(135deg, #0f172a 0%, #020617 100%);
+
+    background-attachment: fixed;
+    color: white;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.main-container {
+    min-height: calc(100vh - 140px);
+}
+
+.weather-card {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    padding: 30px;
+}
+
+.form-control {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: white;
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.form-control:focus {
+    background: rgba(255, 255, 255, 0.3);
+    color: white;
+    box-shadow: none;
+}
+
+.form-control:disabled {
+    background-color: rgba(255, 255, 255, 0.2) !important;
+    opacity: .3;
+}
+
+footer {
+    color: #999;
+    font-size: 14px;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    #getWeatherBtn {
+        width: 100%;
+    }
+}
