@@ -5,6 +5,8 @@ A clean and modern **Weather Dashboard** built with vanilla JavaScript and AJAX 
 
 > **Note**: This is a **portfolio project** and not intended for production use. It fetches real-time weather data from the [OpenWeatherMap API](https://openweathermap.org/).
 
+### 🌐 [Visit Demo](https://sara-jafari-developer.github.io/weather-info/)
+
 ## ✨ Features
 
 - **Real-time Weather Search** by city name
