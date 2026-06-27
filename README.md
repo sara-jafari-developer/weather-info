@@ -95,7 +95,7 @@ weather-app/
 ### Sara Jafari
 - Front-end Developer
 
-- GitHub: @sara.jafari.developer
+- GitHub: @sara-jafari-developer
 
 Made with ❤️ as part of front-end development practice and portfolio showcase.
 
